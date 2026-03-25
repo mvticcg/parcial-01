@@ -1,0 +1,67 @@
+Algoritmo sin_titulo
+	
+	Definir num1, num2, resultado Como Real
+	Definir op Como entero
+	
+	Escribir "Calculadora d Matigod";
+	
+	Escribir "1. Suma";
+	Escribir "2. Resta";
+	Escribir "3. División";
+	Escribir "4. Multiplicación";
+	
+	Escribir "5. Cerrar programa";
+	
+	leer op
+	
+	si op = 1 entonces
+		Escribir "Ingrese el primer número";
+		Leer num1
+		Escribir "ingrese el segundo número";
+		leer num2 
+		resultado = num1 + num2 
+		Escribir "El resultado es ", resultado " :D";
+	finsi
+	
+	si op = 2 entonces
+		Escribir "Ingrese el primer número";
+		Leer num1
+		Escribir "ingrese el segundo número";
+		leer num2 
+		resultado = num1 - num2 
+		Escribir "El resultado es ", resultado " :D";
+	finsi
+	
+	si op = 3 entonces
+		Escribir "Ingrese el primer número";
+		Leer num1
+		Escribir "ingrese el segundo número";
+		leer num2 
+		resultado = num1 / num2 
+		Escribir "El resultado es ", resultado " :D";
+	finsi
+		
+	si op = 1 entonces
+		Escribir "Ingrese el primer número";
+		Leer num1
+		Escribir "ingrese el segundo número";
+		leer num2 
+		resultado = num1 * num2 
+		Escribir "El resultado es ", resultado " :D";
+	finsi
+	
+	si op = 4 entonces
+		Escribir "Ingrese el primer número";
+		Leer num1
+		Escribir "ingrese el segundo número";
+		leer num2 
+		resultado = num1 + num2 
+		Escribir "El resultado es ", resultado " :D";
+	finsi
+	
+	si op = 5 entonces
+	
+		Escribir "Programa finalizado.";
+	finsi
+	
+FinAlgoritmo
